@@ -1,0 +1,15 @@
+# Python の一時ファイル
+__pycache__/
+*.pyc
+.venv/
+
+# 手元用（公開しない）
+起動.bat
+test/
+
+# 実験スクリプトと結果
+run_v5.py
+summary.csv
+final_*.npz
+v5_result.png
+v5_patchy.gif
